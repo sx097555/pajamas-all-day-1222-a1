@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "I put on real pants this morning, but my cat fell asleep on them and I refuse to be the villain who wakes her."
+LINE = "I did put on real pants this morning, but my cat fell asleep on them, and waking her would make me the villain of this house."
 
 
 def main() -> None:
